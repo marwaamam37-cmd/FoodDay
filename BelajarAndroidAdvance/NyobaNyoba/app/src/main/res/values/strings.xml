@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Nyoba Nyoba</string>
+
+    <string name="width">Lebar</string>
+    <string name="heigth">Tinggi</string>
+    <string name="result">Hasil</string>
+    <string name="calculate">Hitung</string>
+    <string name="length">Panjang</string>
+    <string name="second">Second Activity</string>
+    <string name="x">X</string>
+
+    <string name="storage">Storage</string>
+    <string name="kosongkan_input">Kosongkan Input</string>
+    <string name="buka_catatan">Buka Catatan</string>
+    <string name="judul_toolbar">Catatan Pintar</string>
+    <string name="simpan">Simpan</string>
+    <string name="hint_isi_catatan">Tuliskan isi pikiran di sini...</string>
+    <string name="hint_judul_catatan">Judul Catatan</string>
+</resources>

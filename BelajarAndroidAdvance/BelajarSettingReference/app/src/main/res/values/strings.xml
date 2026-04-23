@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Belajar Setting Reference</string>
+
+    <string name="nothing">Tidak ada</string>
+    <string name="name">Nama</string>
+    <string name="email">Email</string>
+    <string name="age">Umur</string>
+    <string name="phone">Nomor Hp</string>
+    <string name="is_love_ml">Suka Mobile Legend?</string>
+
+
+    <string name="key_email">email</string>
+    <string name="key_name">name</string>
+    <string name="key_age">age</string>
+    <string name="key_phone">phone</string>
+    <string name="key_love_ml">love</string>
+</resources>

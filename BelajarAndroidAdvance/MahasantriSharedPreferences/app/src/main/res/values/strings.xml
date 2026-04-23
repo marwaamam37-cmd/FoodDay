@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Mahasantri Shared Preferences</string>
+
+    <string name="card_title">Informasi Mahasantri</string>
+    <string name="update_title">Perbarui Data Mahasantri</string>
+
+    <string name="nama">Nama Mahasantri</string>
+    <string name="email">Email Mahasantri</string>
+    <string name="jurusan">Jurusan Mahasantri</string>
+    <string name="umur">Umur Mahasantri</string>
+    <string name="kelas">Kelas Mahasantri</string>
+    <string name="kehadiran">Kehadiran</string>
+    <string name="is_hadir">Apakah Hadir?</string>
+
+    <string name="dummy_name">Mama Marwa</string>
+    <string name="dummy_email">mamamarwa@gmail.com</string>
+    <string name="dummy_major">Teknik Informatika</string>
+    <string name="dummy_age">20</string>
+    <string name="dummy_kelas">PPM</string>
+    <string name="status_hadir">Hadir</string>
+    <string name="status_tidak_hadir">Tidak Hadir</string>
+    <string name="no_data">Tidak Ada</string>
+
+    <string name="save">Simpan</string>
+    <string name="change">Ubah Data Mahasantri</string>
+
+    <string name="msg_save_success">Data berhasil disimpan</string>
+    <string name="msg_empty_field">Harap isi semua data</string>
+</resources>

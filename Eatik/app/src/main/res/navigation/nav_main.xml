@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+             xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/homeFragment2">
+
+    <fragment
+        android:id="@+id/homeFragment2"
+        android:name="com.example.eatik.ui.HomeFragment"
+        android:label="@string/promo"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/shopFragment2"
+        android:name="com.example.eatik.ui.ShopFragment"
+        android:label="@string/menu"
+        tools:layout="@layout/fragment_shop" />
+    <fragment
+        android:id="@+id/profileFragment2"
+        android:name="com.example.eatik.ui.ProfileFragment"
+        android:label="@string/profile"
+        tools:layout="@layout/fragment_profile" />
+    <fragment
+        android:id="@+id/descriptionFragment2"
+        android:name="com.example.eatik.ui.DescriptionFragment"
+        android:label="@string/description"
+        tools:layout="@layout/fragment_description" />
+    <fragment
+        android:id="@+id/settingsFragment2"
+        android:name="com.example.eatik.ui.SettingsFragment"
+        android:label="@string/settings"
+        tools:layout="@layout/fragment_settings" />
+    <fragment
+        android:id="@+id/availableFragment"
+        android:name="com.example.eatik.ui.AvailableFragment"
+        android:label="fragment_available"
+        tools:layout="@layout/fragment_available" />
+    <fragment
+        android:id="@+id/notAvailableFragment"
+        android:name="com.example.eatik.ui.NotAvailableFragment"
+        android:label="fragment_not_available"
+        tools:layout="@layout/fragment_not_available" />
+</navigation>

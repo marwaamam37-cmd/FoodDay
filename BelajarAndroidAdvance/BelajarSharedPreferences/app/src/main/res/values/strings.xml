@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Belajar Shared Preferences</string>
+
+    <string name="name">Name</string>
+    <string name="email">Email</string>
+    <string name="phone_number">No Handphone</string>
+    <string name="age">Age</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="love_mobile_legend">Love Mobile Legend?</string>
+    <string name="update">Update</string>
+    <string name="change">Change</string>
+    <string name="card_title">Personal Information</string>
+    <string name="form_title">Update Profile</string>
+    <string name="form_sub_title">Enter your details below.</string>
+    <string name="dummy_name">Alucrot</string>
+    <string name="dummy_email">alufeed@gmail.com</string>
+    <string name="dummy_phone">081234567</string>
+    <string name="dummy_age">20</string>
+    <string name="dummy_is_love">IsLOveMobileLegend"</string>
+</resources>
